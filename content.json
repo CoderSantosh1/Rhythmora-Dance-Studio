@@ -1,0 +1,280 @@
+{
+  "sections": {
+    "Header": {
+      "RhythmoraHeader1": {
+        "logo": "assets/logo/logo.svg",
+        "logoImage": "assets/logo/logo.svg",
+        "logoAlt": "Rhythmora Dance Studio",
+        "logoText": "Rhythmora",
+        "logoSub": "Dance Studio",
+        "phone": "+100000000000",
+        "phoneHref": "tel:+100000000000",
+        "topBar": {
+          "phone": "+100000000000",
+          "email": "info@xyz.com",
+          "address": "123 Rhythm Avenue, New York, NY 10001",
+          "emailLabel": "Send Us Email",
+          "locationLabel": "Visit Studio",
+          "emergencyLabel": "Book a Trial Class"
+        },
+        "menu": [
+          {
+            "label": "Home",
+            "name": "Home",
+            "href": "#home",
+            "url": "#home"
+          },
+          {
+            "label": "About Us",
+            "name": "About Us",
+            "href": "#about",
+            "url": "#about"
+          },
+          {
+            "label": "Classes",
+            "name": "Classes",
+            "href": "#services",
+            "url": "#services"
+          },
+          {
+            "label": "Why Choose Us",
+            "name": "Why Choose Us",
+            "href": "#why",
+            "url": "#why"
+          },
+          {
+            "label": "FAQs",
+            "name": "FAQs",
+            "href": "#faq",
+            "url": "#faq"
+          },
+          {
+            "label": "Contact Us",
+            "name": "Contact Us",
+            "href": "#contact",
+            "url": "#contact"
+          }
+        ],
+        "headerType": "sticky"
+      }
+    },
+    "Banner": {
+      "RhythmoraBanner1": {
+        "id": "home",
+        "eyebrow": "DANCE CLASSES FOR ALL AGES",
+        "title": "Feel the Beat,",
+        "titleHighlight": "Find Your Dance",
+        "description": "Ballet, hip hop, salsa and contemporary classes with friendly instructors who help you move with confidence from your very first step.",
+        "primaryButton": "Join a Class",
+        "primaryHref": "#contact",
+        "secondaryButton": "Our Classes",
+        "secondaryHref": "#services",
+        "image": "assets/img/banner.webp",
+        "imageAlt": "Ensemble of dancers performing in white costumes at sunset"
+      }
+    },
+    "Features": {
+      "RhythmoraFeatures1": {
+        "icon": "Dancer",
+        "title": "Learn to Move",
+        "items": [
+          {
+            "icon": "Users",
+            "title": "Expert",
+            "text": "Choreographers"
+          },
+          {
+            "icon": "Calendar",
+            "title": "Flexible",
+            "text": "Class Timings"
+          },
+          {
+            "icon": "Star",
+            "title": "Stage",
+            "text": "Performances"
+          },
+          {
+            "icon": "Sparkles",
+            "title": "Every",
+            "text": "Dance Style"
+          }
+        ]
+      }
+    },
+    "About": {
+      "RhythmoraAbout1": {
+        "eyebrow": "ABOUT US",
+        "title": "Your Creative Home for",
+        "titleHighlight": "Dance & Performance",
+        "description": "Rhythmora is a dance studio for children, teens and adults. From first-time beginners to stage performers, our instructors build technique, fitness and confidence in a warm and encouraging space.",
+        "image": "assets/img/about-main.webp",
+        "imageAlt": "Group of dancers silhouetted against a sunset",
+        "imageSecondary": "assets/img/about-side.webp",
+        "imageSecondaryAlt": "Hip hop dancer in a red hoodie mid-move",
+        "stats": [
+          {
+            "icon": "Award",
+            "value": "10+",
+            "label": "Years Experience"
+          },
+          {
+            "icon": "Users",
+            "value": "800+",
+            "label": "Students Trained"
+          },
+          {
+            "icon": "Star",
+            "value": "120+",
+            "label": "Stage Shows"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "RhythmoraServices1": {
+        "eyebrow": "OUR CLASSES",
+        "title": "Explore Our",
+        "titleHighlight": "Dance Classes",
+        "subtitle": "From classical ballet to street styles, choose a class that matches your age, level and energy.",
+        "cardHref": "#contact",
+        "items": [
+          {
+            "title": "Ballet",
+            "image": "assets/img/class-ballet.webp",
+            "alt": "Ballerina in a white tutu"
+          },
+          {
+            "title": "Hip Hop",
+            "image": "assets/img/class-hiphop.webp",
+            "alt": "Breakdancer performing a floor move"
+          },
+          {
+            "title": "Salsa & Ballroom",
+            "image": "assets/img/class-ballroom.webp",
+            "alt": "Couple practising a partner dance"
+          },
+          {
+            "title": "Kids Dance",
+            "image": "assets/img/class-kids.webp",
+            "alt": "Little dancer in a pink tutu"
+          }
+        ]
+      }
+    },
+    "WhyChooseUs": {
+      "RhythmoraWhyChooseUs1": {
+        "eyebrow": "WHY CHOOSE US",
+        "title": "We Help Every Dancer",
+        "titleHighlight": "Shine on Stage",
+        "description": "With patient teaching, small batches and regular showcases, we make sure every student enjoys learning and sees real progress.",
+        "image": "assets/img/why-choose.webp",
+        "imageAlt": "Ballet dancer standing en pointe",
+        "points": [
+          {
+            "icon": "Award",
+            "title": "Skilled Instructors",
+            "description": "Trained choreographers with stage experience."
+          },
+          {
+            "icon": "Users",
+            "title": "Small Batches",
+            "description": "Personal attention for every dancer."
+          },
+          {
+            "icon": "Star",
+            "title": "Live Showcases",
+            "description": "Regular recitals and competition training."
+          },
+          {
+            "icon": "Calendar",
+            "title": "Flexible Schedule",
+            "description": "Weekday, evening and weekend batches."
+          }
+        ]
+      }
+    },
+    "FAQ": {
+      "RhythmoraFAQ1": {
+        "eyebrow": "FAQS",
+        "title": "Frequently Asked",
+        "titleHighlight": "Questions",
+        "items": [
+          {
+            "question": "Which dance styles do you teach?",
+            "answer": "We teach ballet, hip hop, salsa and ballroom, contemporary, and creative dance for young children."
+          },
+          {
+            "question": "Do I need any dance experience?",
+            "answer": "No. We run beginner batches for every style, and our instructors help you find the right level in your first class."
+          },
+          {
+            "question": "What age groups can join?",
+            "answer": "Children from 4 years, teenagers and adults can all join. Batches are grouped by age and level."
+          },
+          {
+            "question": "What should I wear to class?",
+            "answer": "Wear comfortable clothes that let you move freely. We will tell you which shoes suit your style before you start."
+          },
+          {
+            "question": "Can I book a trial class?",
+            "answer": "Yes. Fill out the contact form with your preferred style and we will reserve a trial slot for you."
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "RhythmoraContact1": {
+        "eyebrow": "CONTACT US",
+        "title": "Get in",
+        "titleHighlight": "Step",
+        "description": "Want to join a class or book a trial? Fill out the form below and our team will get back to you shortly.",
+        "firstNameLabel": "First Name *",
+        "lastNameLabel": "Last Name *",
+        "emailLabel": "Email *",
+        "phoneLabel": "Phone Number *",
+        "subjectLabel": "Dance Style *",
+        "messageLabel": "Message *",
+        "buttonText": "Send Message"
+      }
+    },
+    "Footer": {
+      "RhythmoraFooter1": {
+        "logo": "assets/logo/logo-white.svg",
+        "logoImage": "assets/logo/logo-white.svg",
+        "logoAlt": "Rhythmora Dance Studio",
+        "phone": "+100000000000",
+        "phoneHref": "tel:+100000000000",
+        "email": "info@xyz.com",
+        "emailHref": "mailto:info@xyz.com",
+        "address": "123 Rhythm Avenue, New York, NY 10001",
+        "copyright": "Copyright © 2026. All rights reserved.",
+        "socialLinks": [
+          {
+            "icon": "facebook",
+            "label": "facebook",
+            "href": "https://facebook.com",
+            "url": "https://facebook.com"
+          },
+          {
+            "icon": "instagram",
+            "label": "instagram",
+            "href": "https://instagram.com",
+            "url": "https://instagram.com"
+          },
+          {
+            "icon": "youtube",
+            "label": "youtube",
+            "href": "https://youtube.com",
+            "url": "https://youtube.com"
+          },
+          {
+            "icon": "linkedin",
+            "label": "linkedin",
+            "href": "https://linkedin.com",
+            "url": "https://linkedin.com"
+          }
+        ]
+      }
+    }
+  }
+}

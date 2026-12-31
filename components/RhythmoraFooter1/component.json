@@ -1,0 +1,51 @@
+{
+  "key": "RhythmoraFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "RhythmoraFooter1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "phone",
+    "email",
+    "address",
+    "socialLinks"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo/logo-white.svg",
+    "logoImage": "assets/logo/logo-white.svg",
+    "logoAlt": "Rhythmora Dance Studio",
+    "phone": "+100000000000",
+    "phoneHref": "tel:+100000000000",
+    "email": "info@xyz.com",
+    "emailHref": "mailto:info@xyz.com",
+    "address": "123 Rhythm Avenue, New York, NY 10001",
+    "copyright": "Copyright © 2026. All rights reserved.",
+    "socialLinks": [
+      {
+        "icon": "facebook",
+        "label": "facebook",
+        "href": "https://facebook.com",
+        "url": "https://facebook.com"
+      },
+      {
+        "icon": "instagram",
+        "label": "instagram",
+        "href": "https://instagram.com",
+        "url": "https://instagram.com"
+      },
+      {
+        "icon": "youtube",
+        "label": "youtube",
+        "href": "https://youtube.com",
+        "url": "https://youtube.com"
+      },
+      {
+        "icon": "linkedin",
+        "label": "linkedin",
+        "href": "https://linkedin.com",
+        "url": "https://linkedin.com"
+      }
+    ]
+  }
+}

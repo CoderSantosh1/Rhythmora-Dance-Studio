@@ -1,0 +1,37 @@
+{
+  "key": "RhythmoraFeatures1",
+  "sectionType": "Features",
+  "folder": "features",
+  "name": "RhythmoraFeatures1",
+  "editorFields": [
+    "icon",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "icon": "Dancer",
+    "title": "Learn to Move",
+    "items": [
+      {
+        "icon": "Users",
+        "title": "Expert",
+        "text": "Choreographers"
+      },
+      {
+        "icon": "Calendar",
+        "title": "Flexible",
+        "text": "Class Timings"
+      },
+      {
+        "icon": "Star",
+        "title": "Stage",
+        "text": "Performances"
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Every",
+        "text": "Dance Style"
+      }
+    ]
+  }
+}

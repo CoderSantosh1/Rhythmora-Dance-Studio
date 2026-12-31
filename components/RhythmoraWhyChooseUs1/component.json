@@ -1,0 +1,45 @@
+{
+  "key": "RhythmoraWhyChooseUs1",
+  "sectionType": "WhyChooseUs",
+  "folder": "whychooseus",
+  "name": "RhythmoraWhyChooseUs1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "image",
+    "imageAlt",
+    "points"
+  ],
+  "defaultContent": {
+    "eyebrow": "WHY CHOOSE US",
+    "title": "We Help Every Dancer",
+    "titleHighlight": "Shine on Stage",
+    "description": "With patient teaching, small batches and regular showcases, we make sure every student enjoys learning and sees real progress.",
+    "image": "assets/img/why-choose.webp",
+    "imageAlt": "Ballet dancer standing en pointe",
+    "points": [
+      {
+        "icon": "Award",
+        "title": "Skilled Instructors",
+        "description": "Trained choreographers with stage experience."
+      },
+      {
+        "icon": "Users",
+        "title": "Small Batches",
+        "description": "Personal attention for every dancer."
+      },
+      {
+        "icon": "Star",
+        "title": "Live Showcases",
+        "description": "Regular recitals and competition training."
+      },
+      {
+        "icon": "Calendar",
+        "title": "Flexible Schedule",
+        "description": "Weekday, evening and weekend batches."
+      }
+    ]
+  }
+}

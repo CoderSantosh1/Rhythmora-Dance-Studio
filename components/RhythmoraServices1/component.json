@@ -1,0 +1,43 @@
+{
+  "key": "RhythmoraServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "RhythmoraServices1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "subtitle",
+    "cardHref",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "OUR CLASSES",
+    "title": "Explore Our",
+    "titleHighlight": "Dance Classes",
+    "subtitle": "From classical ballet to street styles, choose a class that matches your age, level and energy.",
+    "cardHref": "#contact",
+    "items": [
+      {
+        "title": "Ballet",
+        "image": "assets/img/class-ballet.webp",
+        "alt": "Ballerina in a white tutu"
+      },
+      {
+        "title": "Hip Hop",
+        "image": "assets/img/class-hiphop.webp",
+        "alt": "Breakdancer performing a floor move"
+      },
+      {
+        "title": "Salsa & Ballroom",
+        "image": "assets/img/class-ballroom.webp",
+        "alt": "Couple practising a partner dance"
+      },
+      {
+        "title": "Kids Dance",
+        "image": "assets/img/class-kids.webp",
+        "alt": "Little dancer in a pink tutu"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "key": "rhythmora-dance-20261231090000",
+  "title": "Rhythmora Dance Studio",
+  "type": "Single Page Website",
+  "categorySlug": "dance",
+  "previewImage": "assets/preview.webp",
+  "image": "assets/preview.webp",
+  "previewDescription": "Rhythmora dance studio with classes for all ages",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "sections": [
+        "Header",
+        "Banner",
+        "Features",
+        "About",
+        "Services",
+        "WhyChooseUs",
+        "FAQ",
+        "Contact",
+        "Footer"
+      ],
+      "sectionType": "Home"
+    }
+  ],
+  "homeSectionOrder": [
+    "Header",
+    "Banner",
+    "Features",
+    "About",
+    "Services",
+    "WhyChooseUs",
+    "FAQ",
+    "Contact",
+    "Footer"
+  ],
+  "sectionVariants": {
+    "Header": "RhythmoraHeader1",
+    "Banner": "RhythmoraBanner1",
+    "Features": "RhythmoraFeatures1",
+    "About": "RhythmoraAbout1",
+    "Services": "RhythmoraServices1",
+    "WhyChooseUs": "RhythmoraWhyChooseUs1",
+    "FAQ": "RhythmoraFAQ1",
+    "Contact": "RhythmoraContact1",
+    "Footer": "RhythmoraFooter1"
+  },
+  "variables": {
+    "--blue-bg": "#3d0c2b",
+    "--hero-bg": "#1f0616",
+    "--font-body": "\"Figtree\", sans-serif",
+    "--font-sans": "var(--font-body)",
+    "--header-bg": "#ffffff",
+    "--color-text": "var(--secondary-text)",
+    "--font-serif": "var(--font-heading)",
+    "--hero-title": "#ffffff",
+    "--primary-bg": "#e5345b",
+    "--color-brand": "var(--primary-bg)",
+    "--font-button": "\"Figtree\", sans-serif",
+    "--header-text": "#2e0a20",
+    "--font-heading": "\"Playfair Display\", serif",
+    "--primary-text": "#ffffff",
+    "--secondary-bg": "#ffffff",
+    "--color-bg-main": "var(--secondary-bg)",
+    "--color-heading": "var(--secondary-text)",
+    "--color-primary": "var(--primary-bg)",
+    "--secondary-text": "#2e0a20",
+    "--primary-link-bg": "#e5345b",
+    "--color-text-light": "#6b2a52",
+    "--secondary-link-bg": "#3d0c2b",
+    "--primary-link-color": "#ffffff",
+    "--font-figtree": "\"Figtree\", sans-serif"
+  },
+  "order": 392,
+  "status": "Active"
+}

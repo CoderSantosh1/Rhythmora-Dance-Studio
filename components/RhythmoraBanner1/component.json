@@ -1,0 +1,31 @@
+{
+  "key": "RhythmoraBanner1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "RhythmoraBanner1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "primaryButton",
+    "primaryHref",
+    "secondaryButton",
+    "secondaryHref",
+    "image",
+    "imageAlt"
+  ],
+  "defaultContent": {
+    "id": "home",
+    "eyebrow": "DANCE CLASSES FOR ALL AGES",
+    "title": "Feel the Beat,",
+    "titleHighlight": "Find Your Dance",
+    "description": "Ballet, hip hop, salsa and contemporary classes with friendly instructors who help you move with confidence from your very first step.",
+    "primaryButton": "Join a Class",
+    "primaryHref": "#contact",
+    "secondaryButton": "Our Classes",
+    "secondaryHref": "#services",
+    "image": "assets/img/banner.webp",
+    "imageAlt": "Ensemble of dancers performing in white costumes at sunset"
+  }
+}

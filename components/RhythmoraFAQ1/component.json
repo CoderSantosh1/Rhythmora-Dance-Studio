@@ -1,0 +1,39 @@
+{
+  "key": "RhythmoraFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "RhythmoraFAQ1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "FAQS",
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "items": [
+      {
+        "question": "Which dance styles do you teach?",
+        "answer": "We teach ballet, hip hop, salsa and ballroom, contemporary, and creative dance for young children."
+      },
+      {
+        "question": "Do I need any dance experience?",
+        "answer": "No. We run beginner batches for every style, and our instructors help you find the right level in your first class."
+      },
+      {
+        "question": "What age groups can join?",
+        "answer": "Children from 4 years, teenagers and adults can all join. Batches are grouped by age and level."
+      },
+      {
+        "question": "What should I wear to class?",
+        "answer": "Wear comfortable clothes that let you move freely. We will tell you which shoes suit your style before you start."
+      },
+      {
+        "question": "Can I book a trial class?",
+        "answer": "Yes. Fill out the contact form with your preferred style and we will reserve a trial slot for you."
+      }
+    ]
+  }
+}

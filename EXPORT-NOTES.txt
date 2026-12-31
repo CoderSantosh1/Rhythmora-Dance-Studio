@@ -1,0 +1,19 @@
+Lestow Theme Upload package
+Theme: Rhythmora Dance Studio
+Theme key: rhythmora-dance-20261231090000
+Category: dance
+Components: Rhythmora{Header,Banner,Features,About,Services,WhyChooseUs,FAQ,Contact,Footer}1
+Fonts: Playfair Display (headings) + Figtree (body and buttons)
+
+Photos: StockSnap (CC0, https://stocksnap.io/license), stored in assets/img
+  banner.webp           https://stocksnap.io/photo/DAG6WC6O73
+  about-main.webp       https://stocksnap.io/photo/B7Z2OZMUCR
+  about-side.webp       https://stocksnap.io/photo/UU0ROKGJW2
+  class-ballet.webp     https://stocksnap.io/photo/CKSJ5O1KB1
+  class-hiphop.webp     https://stocksnap.io/photo/F013CDAC2D
+  class-ballroom.webp   https://stocksnap.io/photo/CUIYO49W8Q
+  class-kids.webp       https://stocksnap.io/photo/V39Y0V1IZA
+  why-choose.webp       https://stocksnap.io/photo/ASJXV7ALQ5
+
+Upload: zip theme.json, content.json, components/, lib/, assets/, EXPORT-NOTES.txt
+and upload at /admin/theme-upload.
